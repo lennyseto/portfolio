@@ -4,7 +4,7 @@ title: Automobile Air-Conditioning System
 featured: false
 ---
 
-![Operating pressures and compressor pressure ratio](/assets/images/Portfolio%20Project-3.webp)
+![Operating pressures and compressor pressure ratio](/assets/images/Portfolio-Project-3.jpg)
 
 ![Thermodynamic states 1, 3, and 4](/assets/images/Portfolio%20Project-4.webp)
 
