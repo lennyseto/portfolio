@@ -9,3 +9,4 @@ imagealt: #Line plot titled "Analysis of Standard Functions" showing sin(x), cos
 ---
 
 > 
+/assets/images/Portfolio Project-3.jpg
