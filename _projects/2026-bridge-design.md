@@ -8,3 +8,10 @@ image: /assets/images/Portfolio-Problem-2.png
 imagealt: Final Design
 ---
 
+<iframe
+  src="{{ '/assets/Portfolio Problem.pdf' | relative_url }}"
+  title="Warren truss calculations"
+  width="100%"
+  height="1000"
+  style="border: 0;">
+</iframe>
